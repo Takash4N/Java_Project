@@ -1,0 +1,22 @@
+package lr1;
+
+import java.util.Scanner;
+
+// Задание 1: ввод фамилии, имени и отчества -> "Hello <фамилия, имя, отчество>"
+public class Example6 {
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
+
+        System.out.print("Введите фамилию: ");
+        String surname = in.nextLine();
+
+        System.out.print("Введите имя: ");
+        String name = in.nextLine();
+
+        System.out.print("Введите отчество: ");
+        String patronymic = in.nextLine();
+
+        System.out.printf("Hello %s, %s, %s%n", surname, name, patronymic);
+        in.close();
+    }
+}
