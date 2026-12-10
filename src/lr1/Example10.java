@@ -3,7 +3,6 @@ package lr1;
 import java.time.Year;
 import java.util.Scanner;
 
-// Задание 5: определение возраста пользователя по году рождения
 public class Example10 {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);

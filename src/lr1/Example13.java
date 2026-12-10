@@ -2,7 +2,6 @@ package lr1;
 
 import java.util.Scanner;
 
-// Задание 8: вычисление суммы двух чисел с помощью оператора +
 public class Example13 {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);

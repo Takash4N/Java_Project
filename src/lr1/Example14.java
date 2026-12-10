@@ -2,7 +2,7 @@ package lr1;
 
 import java.util.Scanner;
 
-// Задание 9: последовательность (n-1), n, (n+1) и квадрат суммы первых трёх чисел
+
 public class Example14 {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);

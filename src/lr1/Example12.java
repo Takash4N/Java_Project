@@ -3,7 +3,7 @@ package lr1;
 import java.time.Year;
 import java.util.Scanner;
 
-// Задание 7: определение года рождения по возрасту
+
 public class Example12 {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);

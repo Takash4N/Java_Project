@@ -2,7 +2,6 @@ package lr1;
 
 import java.util.Scanner;
 
-// Задание 1: ввод фамилии, имени и отчества -> "Hello <фамилия, имя, отчество>"
 public class Example6 {
     public static void main(String[] args) {
         Scanner in = new Scanner(System.in);
